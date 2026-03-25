@@ -1,0 +1,97 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: lavender;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header{
+    background-color: wheat;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-bottom: thick orange solid;
+}
+
+#bolacha{
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+    padding: 50px;
+    border: thick khaki solid;
+    border-radius: 5px;
+    box-shadow: 10px 10px 10px khaki;
+    background-color: wheat;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+#bolacha:hover{
+    cursor: pointer;
+    background-color: rgba(245, 222, 179, 0.658);
+}
+
+#bolacha:active{
+    background-color: wheat;
+}
+
+figure{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+#upgrades{
+    margin-top: 20px;
+    padding: 20px 40px;
+    border-radius: 15px;
+    border: green solid medium;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#upgrades:hover{
+    background-color: rgb(211, 209, 209);
+    cursor: pointer;
+}
+
+#upgrades:active{
+    background-color: white;
+}
+
+#itens ul{
+    background-color: bisque;
+    list-style-type: none;
+    max-width: 1000px;
+    margin: auto;
+}
+
+#itens li{
+    border: medium double rgb(56, 42, 42);
+    margin: 5px;
+    padding: 20px;
+    font-size: 25px;
+    margin-left: -40px;
+    color: rgb(56, 42, 42);
+    user-select: none;
+}
+
+#itens li:hover{
+    cursor: pointer;
+    background-color: rgb(255, 240, 223);
+}
+
+#itens li:active{
+    background-color: rgb(255, 250, 245);
+}
+
+#loja{
+    margin-top: 15px;
+}
+
+#cookeria{
+    border: rgb(49, 40, 27) solid thin;
+    border-radius: 20px;
+}
